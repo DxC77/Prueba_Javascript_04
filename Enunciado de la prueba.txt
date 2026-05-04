@@ -1,0 +1,38 @@
+UF1842 (Javascript) : Evaluación continua 1
+
+Recibo de un restaurante
+
+A partir de la carta de un restaurante, debes elaborar el recibo correspondiente a una orden.
+Hay que indicar:
+-- Qué ha elegido el cliente.
+-- El total de la orden.
+
+IMPORTANTE: Debes utilizar solo las instrucciones vistas en clase.
+
+Este es el enlace al video explicativo: https://youtu.be/JHiZmzYnpAw
+
+Rúbrica:
+
+Aplicación:
+-- perfectamente funcional: 4 puntos
+-- casi completa o con errores leves: 2 puntos
+-- inoperativa o con errores graves: 0 puntos
+
+Calidad del código:
+-- correcto, pasos claros y bien ordenados: 2 puntos
+-- un poco confuso, algunas instrucciones inadecuadas : 1 puntos
+-- muy mala o código copiado de IA: 0 puntos
+
+Documentación:
+
+Comentarios en el código:
+-- adecuados y suficientes: 2 puntos
+-- solo parciales y poco detallados: 1 puntos
+-- insuficientes: 0 puntos
+
+Soft skills: colaboración, participación, puntualidad
+-- muy buenos : 2 puntos
+-- mejorables : 1 puntos
+-- malos : 0 puntos
+
+

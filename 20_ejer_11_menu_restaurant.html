@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Menú Restaurante</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+      main {
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      h1 {
+        /* text-align: center; */
+        font-size: 36px;
+        color: #333;
+      }
+      h2 {
+        /* text-align: center; */
+        color: #555;
+      }
+      ul {
+        list-style-type: none;
+        padding: 0;
+      }
+      li {
+        margin-bottom: 10px;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Restaurant JS</h1>
+      <h2>Menú del día</h2>
+      <ul>
+     <h2>Menú</h2>
+
+<ul id="menu">
+ <h2>Menú</h2>
+<ul>
+  <li>a) Hamburguesa de ternera, 10.50€</li>
+  <li>b) Pizza 4 quesos, 12.85€</li>
+  <li>c) Ensalada variada, 8.95€</li>
+  <li>d) Spaghetti carbonara, 15.80€</li>
+  <li>e) Pollo con patatas, 14.50€</li>
+  <li>f) Sopa de verduras, 7.25€</li>
+  <li>g) Tarta de chocolate, 6.50€</li>
+  <li>h) Helado de vainilla, 5.00€</li>
+  <li>i) Coca-Cola, 2.50€</li>
+  <li>j) Agua, 1.50€</li>
+  <li>k) Café, 1.75€</li>
+  <li>l) Té, 1.85€</li>
+</ul>
+
+<button onclick="pedirPedido()">Hacer pedido</button>
+
+<div id="ticket"></div>
+</ul>
+
+<button onclick="generarTicket()">Generar ticket</button>
+
+<h3>🧾 Ticket</h3>
+<div id="ticket"></div>
+      </ul>
+    </main>
+
+    <script src="20_ejer_11_menu_restaurant.js" defer></script>
+  </body>
+</html>
